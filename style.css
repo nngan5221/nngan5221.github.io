@@ -6,22 +6,15 @@
    ========================================================================== */
 
 /* ---------- Fonts (same families as the .ai file) ---------- */
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Light"),url(gilroy-300.woff2) format("woff2");font-weight:300;font-display:swap}
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Regular"),url(gilroy-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Medium"),url(gilroy-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy SemiBold"),url(gilroy-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy SemiBold Italic"),url(gilroy-600i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Bold"),url(gilroy-700.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"SomeTimeLater";src:url(dfvn-sometimelater.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Modak";src:url(dfvn-modak.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-300.woff2) format("woff2");font-weight:300;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(cormorant-600i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
-@font-face{font-family:"Bricolage";src:url(bricolage-var.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Regular"),url(fonts/gilroy-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Medium"),url(fonts/gilroy-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Gilroy";src:local("SVN-Gilroy SemiBold"),url(fonts/gilroy-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Gilroy";src:local("SVN-Gilroy SemiBold Italic"),url(fonts/gilroy-600i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Bold"),url(fonts/gilroy-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"SomeTimeLater";src:url(fonts/dfvn-sometimelater.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Modak";src:url(fonts/dfvn-modak.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-var.woff2) format("woff2");font-weight:400 500;font-display:swap}
 
 /* ---------- Tokens ---------- */
 :root{
@@ -281,7 +274,7 @@ h1,h2,h3,p{margin:0}
 .logo-block__art:hover img{transform:rotate(-3deg) scale(1.04)}
 .logo-block__text{font-size:clamp(16px,1.25vw,22px);display:grid;justify-items:start;gap:18px}
 .logo-block__text b{color:var(--brand)}
-.uphe-logo{background:#fff7d3 url(uphe-grid.webp) center/88% auto no-repeat;aspect-ratio:1248/1040;padding:7%}
+.uphe-logo{background:#fff7d3 url(img/uphe-grid.webp) center/88% auto no-repeat;aspect-ratio:1248/1040;padding:7%}
 .uphe-logo img{width:86%}
 
 .system{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,90px);padding-bottom:clamp(80px,9vw,140px);text-align:center;justify-items:center}
@@ -530,3 +523,8 @@ h1,h2,h3,p{margin:0}
   .chapter__body{clip-path:none}
   .chapter__title{opacity:1;transform:none}
 }
+
+/* ---- loading polish (added by build.py) ---- */
+img[loading="lazy"]{opacity:0;transition:opacity .6s ease}
+img[loading="lazy"].is-loaded{opacity:1}
+[data-bg]{background-color:#3a2a1f}

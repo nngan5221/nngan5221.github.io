@@ -392,3 +392,18 @@
     });
   }
 })();
+
+/* ---- loading polish (added by build.py) ---- */
+(() => {
+  const done = (img) => img.classList.add('is-loaded');
+  document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+    if (img.complete && img.naturalWidth) done(img); else img.addEventListener('load', () => done(img), { once: true });
+    img.addEventListener('error', () => done(img), { once: true });
+  });
+  const bgs = document.querySelectorAll('[data-bg]');
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.style.backgroundImage = `url(${e.target.dataset.bg})`; io.unobserve(e.target);
+  }), { rootMargin: '600px 0px' });
+  bgs.forEach((el) => io.observe(el));
+})();
