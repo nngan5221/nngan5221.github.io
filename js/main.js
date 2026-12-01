@@ -392,3 +392,12 @@
     });
   }
 })();
+
+/* lazy background photos (added by build_quality.py) */
+(() => {
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.style.backgroundImage = `url(${e.target.dataset.bg})`; io.unobserve(e.target);
+  }), { rootMargin: '800px 0px' });
+  document.querySelectorAll('[data-bg]').forEach((el) => io.observe(el));
+})();
