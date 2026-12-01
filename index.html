@@ -12,7 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="assets/img/keyboard.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/gilroy-500.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/gilroy-700.woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=f147cd83">
 </head>
 <body>
 
@@ -21,7 +24,7 @@
 <!-- ================= MENU BAR ================= -->
 <header class="menubar" id="menubar">
   <a class="menubar__brand" href="#home" aria-label="Về đầu trang">
-    <img src="assets/img/star.webp" alt="" width="22" height="22">
+    <img decoding="async" src="assets/img/star.webp" alt="" width="22" height="22">
     <span>Thuỳ Ngân</span>
   </a>
   <nav class="menubar__nav" aria-label="Điều hướng chính">
@@ -54,14 +57,14 @@
 
     <div class="hero__desk" id="desk">
       <button class="keyboard" id="keyboard" type="button" aria-label="Bàn phím — bấm hoặc gõ phím bất kỳ">
-        <img src="assets/img/keyboard.webp" alt="" width="1600" height="546">
+        <img decoding="async" src="assets/img/keyboard.webp" srcset="assets/img/keyboard-1200.webp 1200w, assets/img/keyboard.webp 1600w" sizes="(max-width: 600px) 100vw, 1240px" alt="" width="1600" height="546">
       </button>
       <div class="spin-badge" aria-hidden="true">
         <svg viewBox="0 0 200 200">
           <defs><path id="badgeCircle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
           <text><textPath href="#badgeCircle" startOffset="0">GRAPHIC DESIGNER ✸ BRANDING ✸ TYPOGRAPHY ✸ PACKAGING ✸</textPath></text>
         </svg>
-        <img src="assets/img/star.webp" alt="" width="274" height="274">
+        <img decoding="async" src="assets/img/star.webp" alt="" width="274" height="274">
       </div>
       <div class="typed-layer" id="typedLayer" aria-hidden="true"></div>
     </div>
@@ -70,15 +73,15 @@
 
   <!-- project cards that trail the cursor -->
   <div class="trail" id="trail" aria-hidden="true">
-    <img class="trail__card" src="assets/img/thumb-uphe.webp" alt="" width="360" height="450">
-    <img class="trail__card" src="assets/img/thumb-otela.webp?v=3" alt="" width="360" height="450">
-    <img class="trail__card" src="assets/img/thumb-ngo.webp?v=3" alt="" width="360" height="450">
-    <img class="trail__card" src="assets/img/thumb-memoirs.webp" alt="" width="360" height="450">
-    <img class="trail__card" src="assets/img/thumb-social.webp" alt="" width="318" height="450">
+    <img decoding="async" class="trail__card" src="assets/img/thumb-uphe.webp" alt="" width="360" height="450">
+    <img decoding="async" class="trail__card" src="assets/img/thumb-otela.webp?v=3" alt="" width="360" height="450">
+    <img decoding="async" class="trail__card" src="assets/img/thumb-ngo.webp?v=3" alt="" width="360" height="450">
+    <img decoding="async" class="trail__card" src="assets/img/thumb-memoirs.webp" alt="" width="360" height="450">
+    <img decoding="async" class="trail__card" src="assets/img/thumb-social.webp" alt="" width="318" height="450">
   </div>
 
   <a class="hero__scroll" href="#about" aria-label="Cuộn xuống">
-    <img src="assets/img/mouse.webp" alt="" width="64" height="63">
+    <img decoding="async" src="assets/img/mouse.webp" alt="" width="64" height="63">
   </a>
 </section>
 
@@ -95,7 +98,7 @@
   <div class="wrap about__top">
     <div class="badge-col reveal">
       <div class="badge-wrap">
-        <img class="badge" src="assets/img/badge.webp" alt="Ảnh chân dung Thuỳ Ngân trên thẻ tên" width="410" height="694">
+        <img decoding="async" loading="lazy" class="badge" src="assets/img/badge.webp" alt="Ảnh chân dung Thuỳ Ngân trên thẻ tên" width="410" height="694">
         <p class="badge__name">Thuỳ Ngân</p>
       </div>
     </div>
@@ -136,17 +139,17 @@
     <div class="skills reveal" style="--d:1">
       <h3 class="outline-text">Design Skills</h3>
       <div class="folders">
-        <button class="folder" data-goto="branding" type="button"><img src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Branding</span></button>
-        <button class="folder" data-goto="graphic" type="button"><img src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Graphic Design</span></button>
-        <button class="folder" data-goto="typography" type="button"><img src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Typography</span></button>
-        <button class="folder" data-goto="packaging" type="button"><img src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Packaging</span></button>
+        <button class="folder" data-goto="branding" type="button"><img decoding="async" loading="lazy" src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Branding</span></button>
+        <button class="folder" data-goto="graphic" type="button"><img decoding="async" loading="lazy" src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Graphic Design</span></button>
+        <button class="folder" data-goto="typography" type="button"><img decoding="async" loading="lazy" src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Typography</span></button>
+        <button class="folder" data-goto="packaging" type="button"><img decoding="async" loading="lazy" src="assets/img/folder.webp?v=3" alt="" width="120" height="101"><span>Packaging</span></button>
       </div>
 
       <h3 class="outline-text">Software skills</h3>
       <ul class="software">
-        <li><img src="assets/img/icon-ai.webp?v=3" alt="Adobe Illustrator" width="48" height="47"><span class="bar" role="meter" aria-label="Adobe Illustrator" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><i style="--v:.9"></i></span><b class="pct" data-to="90">0%</b></li>
-        <li><img src="assets/img/icon-ps.webp?v=3" alt="Adobe Photoshop" width="48" height="47"><span class="bar" role="meter" aria-label="Adobe Photoshop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><i style="--v:.8"></i></span><b class="pct" data-to="80">0%</b></li>
-        <li><img src="assets/img/icon-figma.webp?v=3" alt="Figma" width="48" height="47"><span class="bar" role="meter" aria-label="Figma" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><i style="--v:.45"></i></span><b class="pct" data-to="45">0%</b></li>
+        <li><img decoding="async" loading="lazy" src="assets/img/icon-ai.webp?v=3" alt="Adobe Illustrator" width="48" height="47"><span class="bar" role="meter" aria-label="Adobe Illustrator" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><i style="--v:.9"></i></span><b class="pct" data-to="90">0%</b></li>
+        <li><img decoding="async" loading="lazy" src="assets/img/icon-ps.webp?v=3" alt="Adobe Photoshop" width="48" height="47"><span class="bar" role="meter" aria-label="Adobe Photoshop" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><i style="--v:.8"></i></span><b class="pct" data-to="80">0%</b></li>
+        <li><img decoding="async" loading="lazy" src="assets/img/icon-figma.webp?v=3" alt="Figma" width="48" height="47"><span class="bar" role="meter" aria-label="Figma" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><i style="--v:.45"></i></span><b class="pct" data-to="45">0%</b></li>
       </ul>
     </div>
   </div>
@@ -163,30 +166,30 @@
     <div class="cf__stage" id="cfStage">
       <a class="cf__card window" href="#uphe" data-tags="branding packaging graphic">
         <div class="window__bar"><span class="pill">01. Ủ Phê Coldbrew</span><span class="window__dots"><i></i><i></i><i></i></span></div>
-        <div class="window__body"><img src="assets/img/uphe-hero.webp" alt="Ba chai Ủ Phê Coldbrew" width="1600" height="1013"></div>
+        <div class="window__body"><img decoding="async" loading="lazy" src="assets/img/uphe-hero.webp" srcset="assets/img/uphe-hero-1200.webp 1200w, assets/img/uphe-hero.webp 1600w" sizes="(max-width: 600px) 100vw, 1240px" alt="Ba chai Ủ Phê Coldbrew" width="1600" height="1013"></div>
         <div class="window__meta"><span>Brand Identity . Packaging</span><span>Academic Team Project · 2026</span></div>
       </a>
       <a class="cf__card window" href="#otela" data-tags="branding graphic">
         <div class="window__bar"><span class="pill">02. Ôtêla</span><span class="window__dots"><i></i><i></i><i></i></span></div>
-        <div class="window__body window__body--logo"><img src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA" width="1400" height="500"></div>
+        <div class="window__body window__body--logo"><img decoding="async" loading="lazy" src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA" width="1400" height="500"></div>
         <div class="window__meta"><span>Brand Identity</span><span>Commercial Branding · LCC Group · 2026</span></div>
       </a>
       <a class="cf__card window" href="#ngo" data-tags="branding packaging graphic">
         <div class="window__bar"><span class="pill">03. Ngỏ</span><span class="window__dots"><i></i><i></i><i></i></span></div>
-        <div class="window__body"><img src="assets/img/ngo-cover.jpg?v=3" alt="Hộp quà màu đỏ đô với logo Ngỏ" width="2000" height="1250"></div>
+        <div class="window__body"><img decoding="async" loading="lazy" src="assets/img/ngo-cover.jpg?v=3" srcset="assets/img/ngo-cover-1200.jpg?v=3 1200w, assets/img/ngo-cover.jpg?v=3 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Hộp quà màu đỏ đô với logo Ngỏ" width="2000" height="1250"></div>
         <div class="window__meta"><span>Visual Identity . Floral Atelier</span><span>Personal Project · 2026</span></div>
       </a>
       <a class="cf__card window" href="#memoirs" data-tags="typography graphic">
         <div class="window__bar"><span class="pill">04. Memoirs</span><span class="window__dots"><i></i><i></i><i></i></span></div>
-        <div class="window__body"><img src="assets/img/memoirs-fest.webp" alt="Poster Countdown Fest 2026 dùng typeface MEMOIRS" width="2000" height="1415"></div>
+        <div class="window__body"><img decoding="async" loading="lazy" src="assets/img/memoirs-fest.webp" srcset="assets/img/memoirs-fest-1200.webp 1200w, assets/img/memoirs-fest.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Poster Countdown Fest 2026 dùng typeface MEMOIRS" width="2000" height="1415"></div>
         <div class="window__meta"><span>Typeface Design</span><span>Academic Type Design Project · 2026</span></div>
       </a>
       <a class="cf__card window" href="#social" data-tags="graphic">
         <div class="window__bar"><span class="pill">05. Social Media</span><span class="window__dots"><i></i><i></i><i></i></span></div>
         <div class="window__body window__body--posts">
-          <img src="assets/img/social-3.webp" alt="Post lilybyred" width="1100" height="1557">
-          <img src="assets/img/social-2.webp" alt="Post Anessa" width="1100" height="1375">
-          <img src="assets/img/social-1.webp" alt="Post Laneige" width="1100" height="1375">
+          <img decoding="async" loading="lazy" src="assets/img/social-3.webp" alt="Post lilybyred" width="1100" height="1557">
+          <img decoding="async" loading="lazy" src="assets/img/social-2.webp" alt="Post Anessa" width="1100" height="1375">
+          <img decoding="async" loading="lazy" src="assets/img/social-1.webp" alt="Post Laneige" width="1100" height="1375">
         </div>
         <div class="window__meta"><span>Social Media</span><span>Personal project</span></div>
       </a>
@@ -202,14 +205,14 @@
 <!-- ================= CHAPTER: BRANDING ================= -->
 <section class="chapter" aria-label="Branding">
   <div class="chapter__window reveal">
-    <img class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
+    <img decoding="async" class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
     <div class="chapter__bar">
       <a class="pill pill--lg" href="#uphe">01. Ủ Phê Coldbrew</a>
       <a class="pill pill--lg" href="#otela">02. Ôtêla</a>
       <a class="pill pill--lg" href="#ngo">03. Ngỏ</a>
     </div>
     <div class="chapter__body"><h2 class="sticker-text chapter__title">BRANDING</h2></div>
-    <img class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
+    <img decoding="async" class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
   </div>
 </section>
 
@@ -230,7 +233,7 @@
         <div><dt>Scope</dt><dd>Brand Concept / Logo Design / Visual Identity</dd></div>
       </dl>
     </header>
-    <figure class="case-hero reveal"><img src="assets/img/uphe-hero.webp" alt="Tay ôm ba chai Ủ Phê Coldbrew: Ủ Chín, Ủ Hương, Ủ Sáng" width="1600" height="1013" data-zoom></figure>
+    <figure class="case-hero reveal"><img decoding="async" loading="lazy" src="assets/img/uphe-hero.webp" srcset="assets/img/uphe-hero-1200.webp 1200w, assets/img/uphe-hero.webp 1600w" sizes="(max-width: 600px) 100vw, 1240px" alt="Tay ôm ba chai Ủ Phê Coldbrew: Ủ Chín, Ủ Hương, Ủ Sáng" width="1600" height="1013" data-zoom></figure>
 
     <div class="idea">
       <div class="idea__col reveal">
@@ -244,11 +247,11 @@
     </div>
 
     <div class="mv">
-      <div class="mv__panel reveal" style="background-image:url(assets/img/uphe-mission.webp)">
+      <div class="mv__panel reveal" data-bg="assets/img/uphe-mission.webp" style="">
         <h3>MISSION</h3>
         <p>Biến mỗi chai Cold Brew thành một khoảng nghỉ nhỏ giúp người trẻ nạp lại năng lượng giữa những ngày bận rộn.</p>
       </div>
-      <div class="mv__panel reveal" style="--d:1;background-image:url(assets/img/uphe-vision.webp)">
+      <div class="mv__panel reveal" data-bg="assets/img/uphe-vision.webp" style="--d:1;">
         <h3>VISION</h3>
         <p>Đưa cà phê trở thành một trải nghiệm gần gũi, vui vẻ và dễ tiếp cận hơn với thế hệ trẻ.</p>
       </div>
@@ -264,7 +267,7 @@
     </div>
 
     <div class="logo-block">
-      <div class="logo-block__art uphe-logo reveal"><img src="assets/img/uphe-logo.webp" alt="Logo Ủ Phê: chú mèo Ủ Chill nằm thư giãn trên wordmark" width="1000" height="828"></div>
+      <div class="logo-block__art uphe-logo reveal"><img decoding="async" loading="lazy" src="assets/img/uphe-logo.webp" alt="Logo Ủ Phê: chú mèo Ủ Chill nằm thư giãn trên wordmark" width="1000" height="828"></div>
       <div class="logo-block__text reveal" style="--d:1">
         <span class="tag">PRIMARY LOGO</span>
         <p>Logo Ủ Phê kết hợp Mèo Ủ Chill với wordmark có tạo hình mạnh và bất quy tắc. Dáng mèo thư giãn đối lập với phần chữ chắc, nặng phía dưới, thể hiện tinh thần thương hiệu là <b>chill nhưng vẫn đầy năng lượng</b></p>
@@ -297,14 +300,14 @@
     </div>
 
     <div class="gallery">
-      <figure class="reveal"><img src="assets/img/uphe-photo-1.webp" alt="Chai Ủ Chín đặt trên vỉa hè" loading="lazy" width="2000" height="1125" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/uphe-photo-1.webp" srcset="assets/img/uphe-photo-1-1200.webp 1200w, assets/img/uphe-photo-1.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Chai Ủ Chín đặt trên vỉa hè" loading="lazy" width="2000" height="1125" data-zoom></figure>
       <div class="gallery__pair">
-        <figure class="reveal"><img src="assets/img/uphe-photo-2.webp" alt="Tay cầm chai Ủ Hương ngoài phố" loading="lazy" width="2000" height="1125" data-zoom></figure>
-        <figure class="reveal" style="--d:1"><img src="assets/img/uphe-photo-3.webp" alt="Chai Ủ Sáng đặt trên đầu" loading="lazy" width="2000" height="1125" data-zoom></figure>
+        <figure class="reveal"><img decoding="async" src="assets/img/uphe-photo-2.webp" srcset="assets/img/uphe-photo-2-1200.webp 1200w, assets/img/uphe-photo-2.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Tay cầm chai Ủ Hương ngoài phố" loading="lazy" width="2000" height="1125" data-zoom></figure>
+        <figure class="reveal" style="--d:1"><img decoding="async" src="assets/img/uphe-photo-3.webp" srcset="assets/img/uphe-photo-3-1200.webp 1200w, assets/img/uphe-photo-3.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Chai Ủ Sáng đặt trên đầu" loading="lazy" width="2000" height="1125" data-zoom></figure>
       </div>
-      <figure class="reveal"><img src="assets/img/uphe-posters.webp" alt="Ba poster Ủ Phê treo trên tường" loading="lazy" width="2000" height="1462" data-zoom></figure>
-      <figure class="reveal"><img src="assets/img/uphe-carrier.webp" alt="Khay đựng hai chai Ủ Phê kèm menu Cold Brew" loading="lazy" width="2000" height="1285" data-zoom></figure>
-      <figure class="reveal"><img src="assets/img/uphe-merch.webp" alt="Bộ ấn phẩm Ủ Phê: biển hiệu, standee, menu, túi tote, áo thun" loading="lazy" width="2000" height="1250" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/uphe-posters.webp" srcset="assets/img/uphe-posters-1200.webp 1200w, assets/img/uphe-posters.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Ba poster Ủ Phê treo trên tường" loading="lazy" width="2000" height="1462" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/uphe-carrier.webp" srcset="assets/img/uphe-carrier-1200.webp 1200w, assets/img/uphe-carrier.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Khay đựng hai chai Ủ Phê kèm menu Cold Brew" loading="lazy" width="2000" height="1285" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/uphe-merch.webp" srcset="assets/img/uphe-merch-1200.webp 1200w, assets/img/uphe-merch.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Bộ ấn phẩm Ủ Phê: biển hiệu, standee, menu, túi tote, áo thun" loading="lazy" width="2000" height="1250" data-zoom></figure>
     </div>
   </div>
 </article>
@@ -327,7 +330,7 @@
         <div><dt>Scope</dt><dd>Brand Concept / Logo Design / Visual Identity</dd></div>
       </dl>
     </header>
-    <figure class="case-hero case-hero--logo reveal"><img src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA" width="1400" height="500"></figure>
+    <figure class="case-hero case-hero--logo reveal"><img decoding="async" loading="lazy" src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA" width="1400" height="500"></figure>
 
     <div class="otela-idea">
       <div class="ellipse reveal">
@@ -359,7 +362,7 @@
     </div>
 
     <div class="logo-block">
-      <div class="logo-block__art reveal"><img src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA với chi tiết mascot mèo" width="1400" height="500"></div>
+      <div class="logo-block__art reveal"><img decoding="async" loading="lazy" src="assets/img/otela-logo.webp" alt="Logo ÔTÊLA với chi tiết mascot mèo" width="1400" height="500"></div>
       <div class="logo-block__text reveal" style="--d:1">
         <span class="tag">PRIMARY LOGO</span>
         <p>Logo ÔTÊLA được xây dựng với typography dày tròn, vui nhộn, kết hợp cùng chi tiết mascot để tạo nên một dấu hiệu nhận diện mạnh và dễ ghi nhớ. Sự tương phản giữa các mảng màu giúp logo giữ được năng lượng nhanh, trực tiếp và đầy cá tính của street food</p>
@@ -369,8 +372,8 @@
 
     <div class="logomark reveal">
       <h3 class="logomark__title"><span>LOGO</span><span>MARK</span></h3>
-      <div class="logomark__half"><img class="peek" src="assets/img/otela-mark-blue.webp" alt="Logomark mèo xanh ÔTÊLA trên nền kem" loading="lazy" width="900" height="869"></div>
-      <div class="logomark__half logomark__half--brown"><img class="peek" src="assets/img/otela-mark-orange.webp" alt="Logomark mèo cam ÔTÊLA trên nền nâu" loading="lazy" width="900" height="870"></div>
+      <div class="logomark__half"><img decoding="async" class="peek" src="assets/img/otela-mark-blue.webp" alt="Logomark mèo xanh ÔTÊLA trên nền kem" loading="lazy" width="900" height="869"></div>
+      <div class="logomark__half logomark__half--brown"><img decoding="async" class="peek" src="assets/img/otela-mark-orange.webp" alt="Logomark mèo cam ÔTÊLA trên nền nâu" loading="lazy" width="900" height="870"></div>
     </div>
 
     <div class="otela-system">
@@ -400,9 +403,9 @@
     </div>
 
     <div class="gallery">
-      <figure class="reveal"><img src="assets/img/otela-staff.webp" alt="Nhân viên mặc đồng phục ÔTÊLA cùng sticker enjoy!" loading="lazy" width="2000" height="1332" data-zoom></figure>
-      <figure class="reveal"><img src="assets/img/otela-station.webp" alt="Bộ key visual Street Food Station của ÔTÊLA" loading="lazy" width="2000" height="1125" data-zoom></figure>
-      <figure class="reveal"><img src="assets/img/otela-duo.webp" alt="Bát mì và ly giấy in logomark ÔTÊLA" loading="lazy" width="2000" height="1149" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/otela-staff.webp" srcset="assets/img/otela-staff-1200.webp 1200w, assets/img/otela-staff.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Nhân viên mặc đồng phục ÔTÊLA cùng sticker enjoy!" loading="lazy" width="2000" height="1332" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/otela-station.webp" srcset="assets/img/otela-station-1200.webp 1200w, assets/img/otela-station.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Bộ key visual Street Food Station của ÔTÊLA" loading="lazy" width="2000" height="1125" data-zoom></figure>
+      <figure class="reveal"><img decoding="async" src="assets/img/otela-duo.webp" srcset="assets/img/otela-duo-1200.webp 1200w, assets/img/otela-duo.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Bát mì và ly giấy in logomark ÔTÊLA" loading="lazy" width="2000" height="1149" data-zoom></figure>
     </div>
   </div>
 </article>
@@ -414,7 +417,7 @@
       <div class="case-head__text reveal">
         <p class="case-index"><b>03</b> / 05 · Branding</p>
         <p class="eyebrow">Visual Identity . Floral Atelier</p>
-        <h2 class="ngo__title"><img src="assets/img/ngo-logo.webp" alt="Ngỏ" width="1100" height="868"></h2>
+        <h2 class="ngo__title"><img decoding="async" loading="lazy" src="assets/img/ngo-logo.webp" alt="Ngỏ" width="1100" height="868"></h2>
         <h3 class="label">Brand Overview:</h3>
         <p>Ngỏ là một floral atelier nơi những lời chưa nói và những tâm tư thầm kín được chuyển thành ngôn ngữ của hoa. Mỗi bó hoa không chỉ là một sự sắp đặt, mà còn có thể là một bức thư, lời tri ân hay câu chuyện chưa kịp kể — được Ngỏ lắng nghe và thay người gửi trao trọn vẹn đến người nhận.</p>
       </div>
@@ -424,7 +427,7 @@
         <div><dt>Scope</dt><dd>Brand Concept / Logo Design / Visual Identity</dd></div>
       </dl>
     </header>
-    <figure class="case-hero reveal"><img src="assets/img/ngo-cover.jpg?v=3" alt="Hộp quà màu đỏ đô với logo Ngỏ" width="2000" height="1250" data-zoom></figure>
+    <figure class="case-hero reveal"><img decoding="async" loading="lazy" src="assets/img/ngo-cover.jpg?v=3" srcset="assets/img/ngo-cover-1200.jpg?v=3 1200w, assets/img/ngo-cover.jpg?v=3 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Hộp quà màu đỏ đô với logo Ngỏ" width="2000" height="1250" data-zoom></figure>
 
     <div class="ngo-idea reveal">
       <div class="ngo-idea__text">
@@ -433,11 +436,11 @@
         <span class="tag">The Idea</span>
         <p>Ngỏ tin rằng hoa có ngôn ngữ riêng. Mỗi bó hoa có thể thay người gửi nói một lời yêu thương, một lời cảm ơn hay một câu chuyện còn bỏ ngỏ — được lắng nghe, gói ghém và trao đi bằng ngôn ngữ của những cánh hoa.</p>
       </div>
-      <div class="ngo-idea__media"><img src="assets/img/ngo-ribbon.jpg" alt="Ruy băng đỏ đô in logo Ngỏ" loading="lazy" width="1000" height="1441"></div>
+      <div class="ngo-idea__media"><img decoding="async" src="assets/img/ngo-ribbon.jpg" alt="Ruy băng đỏ đô in logo Ngỏ" loading="lazy" width="1000" height="1441"></div>
     </div>
 
     <div class="anatomy">
-      <div class="anatomy__logo reveal"><img src="assets/img/ngo-logo.webp" alt="Logo Ngỏ" loading="lazy" width="1100" height="868"></div>
+      <div class="anatomy__logo reveal"><img decoding="async" src="assets/img/ngo-logo.webp" alt="Logo Ngỏ" loading="lazy" width="1100" height="868"></div>
       <div class="note note--tl reveal"><b>Nét nối giữa các chữ</b><p>Tượng trưng cho sự kết nối bền chặt giữa người tặng và người nhận. Hoa chính là cầu nối cảm xúc được truyền tải một cách trọn vẹn nhất.</p></div>
       <div class="note note--bl reveal" style="--d:1"><b>Thân cây dây leo</b><p>Nét lượn sóng được lấy cảm hứng từ sự vươn mình mềm mại của những thân cây dây leo, đại diện cho vẻ đẹp nguyên bản, tự do của thiên nhiên mang đến cảm giác nhẹ nhàng và thư giãn.</p></div>
       <div class="note note--tr reveal"><b>Dấu hỏi</b><p>Cách điệu từ dấu hỏi chấm, tượng trưng cho những câu hỏi, những lời muốn "ngỏ" mà người gửi dành cho người nhận. Khách hàng mang đến tiệm một câu hỏi, Ngỏ sẽ giúp bạn biến nó thành một món quà trọn vẹn ý nghĩa.</p></div>
@@ -445,11 +448,11 @@
     </div>
 
     <div class="stack">
-      <figure class="stack__card" style="--ar:1.778"><img src="assets/img/ngo-palette.jpg" alt="Bảng màu Ngỏ: #640017, #2F1B1A, #EFEFD3 cùng ảnh hoa" loading="lazy" width="2000" height="1125" data-zoom></figure>
-      <figure class="stack__card" style="--ar:1.444"><img src="assets/img/ngo-cards.jpg" alt="Thiệp và phong bì Ngỏ: For your next story" loading="lazy" width="2000" height="1385" data-zoom></figure>
-      <figure class="stack__card" style="--ar:1.444"><img src="assets/img/ngo-bag.jpg" alt="Thẻ cảm ơn và túi giấy Ngỏ đựng hoa" loading="lazy" width="2000" height="1385" data-zoom></figure>
-      <figure class="stack__card" style="--ar:1.444"><img src="assets/img/ngo-tags.jpg" alt="Biểu tượng Ngỏ trên hoa và thẻ treo trên cành lan" loading="lazy" width="2000" height="1385" data-zoom></figure>
-      <figure class="stack__card" style="--ar:1.778"><img src="assets/img/ngo-posters.jpg" alt="Ba poster Ngỏ florist" loading="lazy" width="2000" height="1125" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.778"><img decoding="async" src="assets/img/ngo-palette.jpg" srcset="assets/img/ngo-palette-1200.jpg 1200w, assets/img/ngo-palette.jpg 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Bảng màu Ngỏ: #640017, #2F1B1A, #EFEFD3 cùng ảnh hoa" loading="lazy" width="2000" height="1125" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.444"><img decoding="async" src="assets/img/ngo-cards.jpg" srcset="assets/img/ngo-cards-1200.jpg 1200w, assets/img/ngo-cards.jpg 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Thiệp và phong bì Ngỏ: For your next story" loading="lazy" width="2000" height="1385" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.444"><img decoding="async" src="assets/img/ngo-bag.jpg" srcset="assets/img/ngo-bag-1200.jpg 1200w, assets/img/ngo-bag.jpg 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Thẻ cảm ơn và túi giấy Ngỏ đựng hoa" loading="lazy" width="2000" height="1385" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.444"><img decoding="async" src="assets/img/ngo-tags.jpg" srcset="assets/img/ngo-tags-1200.jpg 1200w, assets/img/ngo-tags.jpg 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Biểu tượng Ngỏ trên hoa và thẻ treo trên cành lan" loading="lazy" width="2000" height="1385" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.778"><img decoding="async" src="assets/img/ngo-posters.jpg" srcset="assets/img/ngo-posters-1200.jpg 1200w, assets/img/ngo-posters.jpg 2400w" sizes="(max-width: 600px) 100vw, 1240px" alt="Ba poster Ngỏ florist" loading="lazy" width="2000" height="1125" data-zoom></figure>
     </div>
   </div>
 </article>
@@ -457,10 +460,10 @@
 <!-- ================= CHAPTER: TYPOGRAPHY ================= -->
 <section class="chapter" aria-label="Typography">
   <div class="chapter__window reveal">
-    <img class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
+    <img decoding="async" class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
     <div class="chapter__bar"><a class="pill pill--lg" href="#memoirs">Memoir Display Typeface</a></div>
     <div class="chapter__body"><h2 class="sticker-text chapter__title">Typography</h2></div>
-    <img class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
+    <img decoding="async" class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
   </div>
 </section>
 
@@ -471,7 +474,7 @@
       <div class="memoirs-head__text">
         <p class="case-index"><b>04</b> / 05 · Typography</p>
         <p class="eyebrow">Typeface Design</p>
-        <h2 class="memoirs__title"><img src="assets/img/memoirs-title.webp" alt="MEMOIRS" width="1112" height="205"></h2>
+        <h2 class="memoirs__title"><img decoding="async" loading="lazy" src="assets/img/memoirs-title.webp" alt="MEMOIRS" width="1112" height="205"></h2>
         <h3 class="label">Project Overview:</h3>
         <p>MEMOIRS Display Typeface lấy cảm hứng từ những bộ chữ vẽ tay của họa sĩ Kha Thụy Châu trên các bìa tờ nhạc trước 1975. Typeface giữ lại nét mộc mạc và cảm giác thủ công của nguyên tác, đồng thời tăng độ tương phản và sắc nét để phù hợp với ngôn ngữ thị giác đương đại. MEMOIRS là sự giao thoa giữa ký ức và hiện tại, nơi những dấu ấn cũ được kể lại bằng một tinh thần mới.</p>
         <dl class="meta meta--dark">
@@ -481,29 +484,29 @@
         </dl>
       </div>
       <div class="sticker-board" id="stickerBoard" aria-label="Sticker MEMOIRS — có thể kéo thả">
-        <img class="drag" src="assets/img/memoirs-star.webp" alt="" style="--x:6%;--y:6%;--w:17%;--r:-8deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-stool-1.webp" alt="" style="--x:72%;--y:4%;--w:20%;--r:6deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-sticker-memoirs.webp" alt="MEMOIRS" style="--x:18%;--y:28%;--w:64%;--r:-2deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-sticker-display.webp" alt="Display" style="--x:10%;--y:52%;--w:36%;--r:3deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-sticker-typeface.webp" alt="Typeface" style="--x:50%;--y:52%;--w:42%;--r:-4deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-stool-2.webp" alt="" style="--x:16%;--y:74%;--w:19%;--r:-10deg" draggable="false">
-        <img class="drag" src="assets/img/memoirs-stool-3.webp" alt="" style="--x:66%;--y:74%;--w:19%;--r:10deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-star.webp" alt="" style="--x:6%;--y:6%;--w:17%;--r:-8deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-stool-1.webp" alt="" style="--x:72%;--y:4%;--w:20%;--r:6deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-sticker-memoirs.webp" alt="MEMOIRS" style="--x:18%;--y:28%;--w:64%;--r:-2deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-sticker-display.webp" alt="Display" style="--x:10%;--y:52%;--w:36%;--r:3deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-sticker-typeface.webp" alt="Typeface" style="--x:50%;--y:52%;--w:42%;--r:-4deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-stool-2.webp" alt="" style="--x:16%;--y:74%;--w:19%;--r:-10deg" draggable="false">
+        <img decoding="async" loading="lazy" class="drag" src="assets/img/memoirs-stool-3.webp" alt="" style="--x:66%;--y:74%;--w:19%;--r:10deg" draggable="false">
         <p class="sticker-board__hint">Kéo thả sticker</p>
       </div>
     </header>
 
     <div class="stack">
-      <figure class="stack__card stack__card--cream" style="--ar:1.375"><img src="assets/img/memoirs-alphabet.webp" alt="Vietnamese Alphabet: bảng chữ cái tiếng Việt, số và ký hiệu của typeface MEMOIRS" loading="lazy" width="2000" height="1454" data-zoom></figure>
+      <figure class="stack__card stack__card--cream" style="--ar:1.375"><img decoding="async" src="assets/img/memoirs-alphabet.webp" srcset="assets/img/memoirs-alphabet-1200.webp 1200w, assets/img/memoirs-alphabet.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Vietnamese Alphabet: bảng chữ cái tiếng Việt, số và ký hiệu của typeface MEMOIRS" loading="lazy" width="2000" height="1454" data-zoom></figure>
       <div class="stack__card stack__card--pair" style="--ar:3.556">
-        <img src="assets/img/memoirs-measure.webp" alt="Thông số dựng chữ “Chữ” ở 600 pt" loading="lazy" width="2000" height="1125" data-zoom>
-        <img src="assets/img/memoirs-lines.webp" alt="Ascender line, Cap height, X-height và Baseline của chữ “Chữ”" loading="lazy" width="2000" height="1125" data-zoom>
+        <img decoding="async" src="assets/img/memoirs-measure.webp" srcset="assets/img/memoirs-measure-1200.webp 1200w, assets/img/memoirs-measure.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Thông số dựng chữ “Chữ” ở 600 pt" loading="lazy" width="2000" height="1125" data-zoom>
+        <img decoding="async" src="assets/img/memoirs-lines.webp" srcset="assets/img/memoirs-lines-1200.webp 1200w, assets/img/memoirs-lines.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Ascender line, Cap height, X-height và Baseline của chữ “Chữ”" loading="lazy" width="2000" height="1125" data-zoom>
       </div>
       <div class="stack__card stack__card--pair" style="--ar:1.778">
-        <img src="assets/img/memoirs-glyph-H-upper.webp" alt="Dựng hình chữ H hoa" loading="lazy" width="1000" height="1125" data-zoom>
-        <img src="assets/img/memoirs-glyph-h-lower.webp" alt="Dựng hình chữ h thường" loading="lazy" width="1000" height="1125" data-zoom>
+        <img decoding="async" src="assets/img/memoirs-glyph-H-upper.webp" alt="Dựng hình chữ H hoa" loading="lazy" width="1000" height="1125" data-zoom>
+        <img decoding="async" src="assets/img/memoirs-glyph-h-lower.webp" alt="Dựng hình chữ h thường" loading="lazy" width="1000" height="1125" data-zoom>
       </div>
-      <figure class="stack__card" style="--ar:1.414"><img src="assets/img/memoirs-food.webp" alt="Poster Cơm Tấm Sài Gòn, Bún Bò Huế, Bánh Xèo Đà Nẵng" loading="lazy" width="2000" height="1415" data-zoom></figure>
-      <figure class="stack__card" style="--ar:1.414"><img src="assets/img/memoirs-fest.webp" alt="Poster Countdown Fest 2026: Sài Gòn, Hà Nội, Đà Nẵng" loading="lazy" width="2000" height="1415" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.414"><img decoding="async" src="assets/img/memoirs-food.webp" srcset="assets/img/memoirs-food-1200.webp 1200w, assets/img/memoirs-food.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Poster Cơm Tấm Sài Gòn, Bún Bò Huế, Bánh Xèo Đà Nẵng" loading="lazy" width="2000" height="1415" data-zoom></figure>
+      <figure class="stack__card" style="--ar:1.414"><img decoding="async" src="assets/img/memoirs-fest.webp" srcset="assets/img/memoirs-fest-1200.webp 1200w, assets/img/memoirs-fest.webp 2000w" sizes="(max-width: 600px) 100vw, 1240px" alt="Poster Countdown Fest 2026: Sài Gòn, Hà Nội, Đà Nẵng" loading="lazy" width="2000" height="1415" data-zoom></figure>
     </div>
   </div>
 </article>
@@ -511,10 +514,10 @@
 <!-- ================= CHAPTER: SOCIAL MEDIA ================= -->
 <section class="chapter" aria-label="Social Media">
   <div class="chapter__window reveal">
-    <img class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
+    <img decoding="async" class="chapter__star" src="assets/img/star.webp" alt="" width="200" height="200">
     <div class="chapter__bar"><a class="pill pill--lg" href="#social">Personal project</a></div>
     <div class="chapter__body"><h2 class="sticker-text chapter__title">Social Media</h2></div>
-    <img class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
+    <img decoding="async" class="chapter__mouse" src="assets/img/mouse.webp" alt="" width="160" height="157">
   </div>
 </section>
 
@@ -526,9 +529,9 @@
       <p class="eyebrow">Personal project</p>
     </header>
     <div class="social__row">
-      <figure class="post reveal"><img src="assets/img/social-3.webp" alt="Post mạng xã hội cho lilybyred: Tháng Của Nắng, Toả Sáng Bling Bling" loading="lazy" width="1100" height="1557" data-zoom><figcaption><b>lilybyred</b><span>01</span></figcaption></figure>
-      <figure class="post reveal" style="--d:1"><img src="assets/img/social-2.webp" alt="Post mạng xã hội cho Anessa: Chăm Da Khoẻ Mạnh, Săn Deal Cực Đỉnh" loading="lazy" width="1100" height="1375" data-zoom><figcaption><b>Anessa</b><span>02</span></figcaption></figure>
-      <figure class="post reveal" style="--d:2"><img src="assets/img/social-1.webp" alt="Post mạng xã hội cho Laneige: Happy International Women's Day 8/3" loading="lazy" width="1100" height="1375" data-zoom><figcaption><b>Laneige</b><span>03</span></figcaption></figure>
+      <figure class="post reveal"><img decoding="async" src="assets/img/social-3.webp" alt="Post mạng xã hội cho lilybyred: Tháng Của Nắng, Toả Sáng Bling Bling" loading="lazy" width="1100" height="1557" data-zoom><figcaption><b>lilybyred</b><span>01</span></figcaption></figure>
+      <figure class="post reveal" style="--d:1"><img decoding="async" src="assets/img/social-2.webp" alt="Post mạng xã hội cho Anessa: Chăm Da Khoẻ Mạnh, Săn Deal Cực Đỉnh" loading="lazy" width="1100" height="1375" data-zoom><figcaption><b>Anessa</b><span>02</span></figcaption></figure>
+      <figure class="post reveal" style="--d:2"><img decoding="async" src="assets/img/social-1.webp" alt="Post mạng xã hội cho Laneige: Happy International Women's Day 8/3" loading="lazy" width="1100" height="1375" data-zoom><figcaption><b>Laneige</b><span>03</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -543,7 +546,7 @@
       <a class="contact-btn reveal" style="--d:2" href="https://www.behance.net/ngnnguyn270" target="_blank" rel="noopener"><small>Behance</small><span>behance.net/ngnnguyn270</span></a>
     </div>
     <div class="contact__desk reveal">
-      <img class="contact__keyboard" src="assets/img/keyboard.webp" alt="" width="1600" height="546" loading="lazy">
+      <img decoding="async" class="contact__keyboard" src="assets/img/keyboard.webp" srcset="assets/img/keyboard-1200.webp 1200w, assets/img/keyboard.webp 1600w" sizes="(max-width: 600px) 100vw, 1240px" alt="" width="1600" height="546" loading="lazy">
     </div>
   </div>
   <footer class="footer">© 2026 Nguyễn Thị Thuỳ Ngân · Graphic Designer</footer>
@@ -553,16 +556,16 @@
 
 <!-- ================= DOCK ================= -->
 <nav class="dock is-hidden" id="dock" aria-label="Dock dự án">
-  <a href="#home" data-target="home" title="Portfolio"><img src="assets/img/star.webp" alt="Portfolio"></a>
-  <a href="#about" data-target="about" title="About me"><img src="assets/img/folder.webp?v=3" alt="About me"></a>
+  <a href="#home" data-target="home" title="Portfolio"><img decoding="async" src="assets/img/star.webp" alt="Portfolio"></a>
+  <a href="#about" data-target="about" title="About me"><img decoding="async" loading="lazy" src="assets/img/folder.webp?v=3" alt="About me"></a>
   <span class="dock__sep" aria-hidden="true"></span>
-  <a href="#uphe" data-target="uphe" title="Ủ Phê Coldbrew" class="dock__thumb"><img src="assets/img/thumb-uphe.webp" alt="Ủ Phê Coldbrew"></a>
-  <a href="#otela" data-target="otela" title="ÔTÊLA" class="dock__thumb"><img src="assets/img/thumb-otela.webp?v=3" alt="ÔTÊLA"></a>
-  <a href="#ngo" data-target="ngo" title="Ngỏ" class="dock__thumb"><img src="assets/img/thumb-ngo.webp?v=3" alt="Ngỏ"></a>
-  <a href="#memoirs" data-target="memoirs" title="MEMOIRS" class="dock__thumb"><img src="assets/img/thumb-memoirs.webp" alt="MEMOIRS"></a>
-  <a href="#social" data-target="social" title="Social Media" class="dock__thumb"><img src="assets/img/thumb-social.webp" alt="Social Media"></a>
+  <a href="#uphe" data-target="uphe" title="Ủ Phê Coldbrew" class="dock__thumb"><img decoding="async" src="assets/img/thumb-uphe.webp" alt="Ủ Phê Coldbrew"></a>
+  <a href="#otela" data-target="otela" title="ÔTÊLA" class="dock__thumb"><img decoding="async" src="assets/img/thumb-otela.webp?v=3" alt="ÔTÊLA"></a>
+  <a href="#ngo" data-target="ngo" title="Ngỏ" class="dock__thumb"><img decoding="async" src="assets/img/thumb-ngo.webp?v=3" alt="Ngỏ"></a>
+  <a href="#memoirs" data-target="memoirs" title="MEMOIRS" class="dock__thumb"><img decoding="async" src="assets/img/thumb-memoirs.webp" alt="MEMOIRS"></a>
+  <a href="#social" data-target="social" title="Social Media" class="dock__thumb"><img decoding="async" src="assets/img/thumb-social.webp" alt="Social Media"></a>
   <span class="dock__sep" aria-hidden="true"></span>
-  <a href="#contact" data-target="contact" title="Contact"><img src="assets/img/mouse.webp" alt="Contact"></a>
+  <a href="#contact" data-target="contact" title="Contact"><img decoding="async" src="assets/img/mouse.webp" alt="Contact"></a>
 </nav>
 
 <!-- ================= LIGHTBOX & TOAST ================= -->
@@ -574,6 +577,6 @@
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=375aa091" defer></script>
 </body>
 </html>
