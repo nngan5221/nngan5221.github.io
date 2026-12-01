@@ -6,7 +6,6 @@
    ========================================================================== */
 
 /* ---------- Fonts (same families as the .ai file) ---------- */
-@font-face{font-family:"Gilroy";src:local("SVN-Gilroy Light"),url(../assets/fonts/gilroy-300.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:"Gilroy";src:local("SVN-Gilroy Regular"),url(../assets/fonts/gilroy-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Gilroy";src:local("SVN-Gilroy Medium"),url(../assets/fonts/gilroy-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Gilroy";src:local("SVN-Gilroy SemiBold"),url(../assets/fonts/gilroy-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -14,13 +13,7 @@
 @font-face{font-family:"Gilroy";src:local("SVN-Gilroy Bold"),url(../assets/fonts/gilroy-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"SomeTimeLater";src:url(../assets/fonts/dfvn-sometimelater.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Modak";src:url(../assets/fonts/dfvn-modak.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-300.woff2) format("woff2");font-weight:300;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-300i.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-400i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(../assets/fonts/cormorant-600i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
 @font-face{font-family:"Bricolage";src:url(../assets/fonts/bricolage-var.woff2) format("woff2");font-weight:200 800;font-display:swap}
 
 /* ---------- Tokens ---------- */
